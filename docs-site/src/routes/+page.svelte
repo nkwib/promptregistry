@@ -16,7 +16,7 @@
     <div class="hero-copy">
       <span class="badge">
         <span class="dot" aria-hidden="true"></span>
-        v0.1 · MIT · TypeScript SDK + CLI
+        v0.3 · MIT · TypeScript SDK + CLI
       </span>
       <h1>
         When the manifest changes,<br />
