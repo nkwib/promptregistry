@@ -12,6 +12,10 @@ The next `tsc --noEmit` on a consumer's repo names the offending prompt and the 
 
 ![rewritten tsc error](./docs/hero-tsc.svg)
 
+## Upgrading to 0.3.0
+
+Use Node.js 20.19.0 or later. Remove unknown fields from manifest entries, delimiters and lockfile entries before running `check`. The runtime now uses `@nkwib/tprompt`. The CLI uses CAC 7 and Zod 4, and supports TypeScript 5 and 6.
+
 ## What it does
 
 1. **Static manifest** — a JSON file hosted on GitHub raw, a release asset, or a public bucket. Each entry has a name, version, template string, and delimiter.

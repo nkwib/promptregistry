@@ -24,7 +24,7 @@ npm install @nkwib/promptregistry
 npm install --save-dev typescript
 ```
 
-Requires Node 20+. The CLI installs a single bin entry: `promptregistry`.
+Requires Node 20.19.0+. The CLI installs a single bin entry: `promptregistry`.
 
 <h2 id="manifest">Author a manifest</h2>
 
